@@ -4,6 +4,8 @@ botao.addEventListener("click", mudarTitulo)
 
 function mudarTitulo(evento) {
     titulo.textContent = 'Outro titulo'
+
+    
 }
 
 
